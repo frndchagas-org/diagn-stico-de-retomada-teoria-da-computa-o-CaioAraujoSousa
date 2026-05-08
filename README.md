@@ -152,7 +152,7 @@ O que ainda não entendi:
 Depois de finalizar, copie no Moodle:
 
 ```text
-Repositório:
-Commit final:
-Autoavaliação: nível atual, maior dificuldade e tópico que precisa ser retomado.
+Repositório: diagn-stico-de-retomada-teoria-da-computa-o-CaioAraujoSousa
+Commit final: Diagnostico Final (Entregue)
+Autoavaliação: nível atual: Intermediário, maior dificuldade: Linguagens sensíveis, irrestritas e gramáticas e tópico que precisa ser retomado: Gramaticas, linguagens no geral.
 ```
